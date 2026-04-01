@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Supriya Udnoor Portfolio</title>
+<title>Supriya Udnoor | Portfolio</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -16,57 +16,97 @@
 }
 
 body {
-  background: #0f172a;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
   color: #fff;
 }
 
-header {
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+nav h2 {
+  color: #38bdf8;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
   text-align: center;
-  padding: 60px 20px;
+  padding: 80px 20px;
 }
 
-header h1 {
-  font-size: 40px;
+.hero img {
+  width: 130px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #38bdf8;
 }
 
-header p {
+.hero h1 {
+  font-size: 45px;
+}
+
+.hero p {
+  margin: 10px 0;
   color: #94a3b8;
-  margin-top: 10px;
 }
 
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: #000;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SECTION */
 section {
-  padding: 40px 20px;
-  max-width: 900px;
+  padding: 50px 20px;
+  max-width: 1000px;
   margin: auto;
 }
 
 h2 {
-  margin-bottom: 20px;
   color: #38bdf8;
+  margin-bottom: 20px;
 }
 
+/* CARD */
 .card {
-  background: #1e293b;
+  background: rgba(255,255,255,0.05);
   padding: 20px;
-  border-radius: 12px;
+  border-radius: 15px;
   margin-bottom: 15px;
+  backdrop-filter: blur(10px);
   transition: 0.3s;
 }
 
 .card:hover {
-  transform: translateY(-5px);
+  transform: scale(1.03);
 }
 
+/* SKILLS */
 .skills span {
   display: inline-block;
   background: #38bdf8;
   color: #000;
-  padding: 8px 12px;
-  margin: 5px;
+  padding: 8px 14px;
+  margin: 6px;
   border-radius: 20px;
-  font-size: 14px;
 }
 
+/* FOOTER */
 footer {
   text-align: center;
   padding: 20px;
@@ -77,12 +117,28 @@ footer {
 
 <body>
 
-<header>
-  <h1>Supriya Udnoor</h1>
-  <p>MCA Student | Aspiring Software Developer</p>
-</header>
+<nav>
+  <h2>Supriya</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 
-<section>
+<div class="hero">
+  <!-- Replace with your image file -->
+  <img src="profile.jpg" alt="Profile Photo">
+  
+  <h1>Hi, I'm Supriya 👋</h1>
+  <p>MCA Student | Aspiring Software Developer</p>
+
+  <!-- Replace resume.pdf with your file -->
+  <a href="resume.pdf" class="btn" download>Download Resume</a>
+</div>
+
+<section id="about">
   <h2>About Me</h2>
   <div class="card">
     <p>
@@ -92,7 +148,7 @@ footer {
   </div>
 </section>
 
-<section>
+<section id="skills">
   <h2>Skills</h2>
   <div class="card skills">
     <span>Python</span>
@@ -101,10 +157,11 @@ footer {
     <span>MySQL</span>
     <span>Data Analysis</span>
     <span>Linux</span>
+    <span>Problem Solving</span>
   </div>
 </section>
 
-<section>
+<section id="projects">
   <h2>Projects</h2>
 
   <div class="card">
@@ -114,26 +171,30 @@ footer {
 
   <div class="card">
     <h3>Hospital Management System</h3>
-    <p>Manages patient records and hospital equipment.</p>
+    <p>Manages patient records and hospital operations.</p>
   </div>
 
   <div class="card">
-    <h3>COVID-19 Test Management</h3>
-    <p>System for tracking testing data efficiently.</p>
+    <h3>COVID-19 Test Management System</h3>
+    <p>Tracks testing data and results efficiently.</p>
   </div>
 
   <div class="card">
     <h3>Railway Reservation System</h3>
-    <p>Seat booking and management system.</p>
+    <p>Seat booking and scheduling system.</p>
   </div>
 
 </section>
 
-<section>
+<section id="contact">
   <h2>Contact</h2>
   <div class="card">
     <p>Email: supriyaudnoor18@gmail.com</p>
     <p>Phone: 6366949442</p>
+
+    <!-- Add your links -->
+    <p>GitHub: https://github.com/yourusername</p>
+    <p>LinkedIn: https://linkedin.com/in/yourprofile</p>
   </div>
 </section>
 
